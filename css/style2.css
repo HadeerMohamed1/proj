@@ -1,0 +1,354 @@
+body {
+  background-color: #eee;
+}
+
+/* Navbar */
+
+.navbar .navbar-nav .dropdown {
+  width: fit-content;
+}
+
+.text-gradient {
+  background: linear-gradient(to top,blue,blue,red);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+}
+
+.navbar .dropdown-menu {
+  background-color: #ffffffab;
+  position: absolute;
+  top: 55px;
+}
+
+@media (max-width: 767px) {
+  .dropdown-menu {
+    min-width: 30rem;
+  }
+}
+.btn:hover .trips{
+  color: rgb(245, 131, 131);
+}
+.btn-primary {
+  background-color: #ff6f61; /* برتقالي/أحمر فاتح */
+  border: none;
+  transition: all 0.3s ease-in-out;
+}
+
+.btn-primary:hover {
+  background-color: #e85c50; /* أغمق شوية عند الهوفر */
+  transform: scale(1.05);
+}
+
+/* /////////////////////////////////////////////////// */
+
+/* Modal */
+
+.modal-dialog .modal-body .modal-text {
+  font-size: 14px;
+  color: rgb(61, 59, 59);
+}
+
+.form-check-input:focus {
+  box-shadow: none;
+}
+
+/* /////////////////////////////////////////////////// */
+
+/* Carousel */
+
+.carousel-inner .carousel-item img {
+  height: calc(100vh - 75.2px);
+}
+
+.carousel-inner .carousel-caption {
+  /* background-color: rgba(88, 190, 137, 0.6); */
+  border-radius: 10px;
+  padding: 25px 40px;
+}
+
+/* /////////////////////////////////////////////////// */
+
+/* Icon */
+
+.rightIcon {
+  z-index: 10000;
+  right: 50px;
+  top: 180px;
+}
+
+/* .rightIcon li:hover .icon {
+  color: rgb(4, 183, 105) !important;
+} */
+.icons a{
+  color:rgb(27, 236, 236);
+  font-size: 40px;
+}
+.icons a:hover{
+  color:rgb(50, 35, 250); ;
+} 
+.i2:hover{
+color: #0d9181;
+}
+.i3:hover{
+color:rgb(61, 61, 233);
+}
+.i5:hover{
+background: linear-gradient(to top,blue,blue,red);
+-webkit-background-clip: text;
+-webkit-text-fill-color: transparent;
+background-clip: text;
+color: transparent;
+}
+
+/* /////////////////////////////////////////////////// */
+
+/* Welcome */
+
+.box,
+.translate,
+.footer {
+  background-color: rgb(88, 190, 137);
+}
+
+.text-gradient1 {
+  background: linear-gradient(to bottom,blue,blue,red,gray);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+
+}
+
+.box button:hover {
+  background-color: rgb(182, 181, 181);
+}
+
+/* Accordion */
+
+.accordion-button:focus {
+  z-index: 3;
+  border-color: none;
+  outline: 0;
+  box-shadow: none;
+}
+
+/* Translate */
+
+.translate .btn:hover {
+  background-color: rgb(182, 181, 181);
+}
+
+/* ///////////////////////////////////////// */
+
+.img-fixed {
+  width: 100%;
+  height: 350px;
+  background-image:url(../images/sydney\ bridge.jpg);
+  background-size: cover;
+  background-attachment: fixed;
+}
+.title2 {
+  background-color: #006d77; /* Teal غامق */
+  color: #fff;
+  border-radius: 5px;
+  height: 20vh;
+  padding-top: 7vh;
+  text-transform: capitalize;
+}
+
+.bg-white{
+  background-color: #fff !important;
+}
+
+/* //////////////////////////////////////// */
+
+.card .img-fluid {
+  max-width: 100%;
+  height: 450px;
+}
+
+.card-city {
+  position: relative;
+}
+
+.card-city::before {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 0;
+  top: 0;
+  left: 0;
+  background-color: rgba(126, 218, 171, 0.5);
+  transition: 1s;
+  border-radius: 5px;
+}
+
+.card-city:hover::before {
+  width: 100%;
+  height: 100%;
+}
+
+.card-city::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 0;
+  bottom: 0;
+  right: 0;
+  background-color: rgba(126, 218, 171, 0.5);
+  transition: 1s;
+  border-radius: 5px;
+}
+
+.card-city:hover::after {
+  width: 100%;
+  height: 100%;
+}
+
+.img-fixed2 {
+  width: 100%;
+  height: 350px;
+  background-image: url(../images/liberty\ statue.jpg);
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+
+/* ////////////////////////////////////// */
+
+@media (max-width: 767px) {
+  .container .thanks-card {
+    width: 350px;
+    margin: auto;
+  }
+}
+
+.container .card .thanks-img {
+  width: 90px;
+  height: 120px;
+  border-radius: 50%;
+  border: 2px solid rgb(210, 210, 210);
+}
+
+.container .thanks-card,
+.container .thanks-card img,
+.container .card-img-overlay {
+  border-radius: 20px;
+  background-color: #0f5132a8;
+  transition: 1s;
+  transform: scale(1, 1);
+  cursor: pointer;
+}
+
+.container .thanks-card:hover,
+.container .thanks-card img:hover,
+.container .card-img-overlay:hover {
+  background-color: #84202982;
+}
+
+.container .thanks-card:hover,
+.container .thanks-card img:hover {
+  transform: scale(0.9, 0.9);
+}
+
+.container .thanks-card .card-title,
+.container .thanks-card img .card-title {
+  transition: 1s;
+}
+
+.container .thanks-card:hover .card-title,
+.container .thanks-card img:hover .card-title {
+  padding-top: 10px;
+}
+
+/* //////////////////////////////////////////////// */
+
+.container .card .card-border {
+  height: 6px;
+  max-width: 120px;
+}
+
+.container .card .btns button {
+  transition: 1s;
+}
+
+.container .card .btns button:not(:last-child) {
+  cursor: default;
+}
+
+.container .card .btns1 button:hover {
+  background-color: #0d6efd;
+  color: rgb(222, 222, 222) !important;
+}
+
+.container .card .btns2 button:hover {
+  background-color: #198754;
+  color: rgb(222, 222, 222) !important;
+}
+
+.container .card .btns3 button:hover {
+  background-color: #dc3545;
+  color: rgb(222, 222, 222) !important;
+}
+
+.container .card .btns4 button:hover {
+  background-color: #ffc107;
+  color: #212529 !important;
+}
+
+/* //////////////////////////////////////////////// */
+
+/* Card News */
+
+.custom-shadow {
+  box-shadow: 0 0 30px rgba(182, 66, 193, 0.5);
+}
+
+@media (min-width: 768px) {
+  .img-wrapper {
+    overflow: hidden;
+  }
+
+  .clipped-img-one {
+    width: 100%;
+    height: auto;
+    clip-path: polygon(0% 0%, 90% 0%, 100% 100%, 10% 100%);
+    transition: clip-path 0.3s ease-in-out;
+  }
+
+  .clipped-img-tow {
+    width: 100%;
+    margin-left: -45px;
+    height: auto;
+    clip-path: polygon(10% 0%, 100% 0%, 90% 100%, 0% 100%);
+    transition: clip-path 0.3s ease-in-out;
+  }
+}
+
+@media (max-width: 767px) {
+  .img-wrapper img {
+    max-height: 300px;
+    border-radius: 10px 10px 0px 0px;
+  }
+}
+
+/* //////////////////////////////////////////////////////////////// */
+
+/* Join US */
+
+@media (max-width: 767px) {
+  .container .box-join {
+    width: 250px;
+    margin: auto;
+  }
+}
+
+/* //////////////////////////////////////////////////////////////// */
+
+/* Footer */
+
+.footer .footer-list li a:hover {
+  color: #dc3545 !important;
+}
